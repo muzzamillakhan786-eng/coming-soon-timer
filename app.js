@@ -7,10 +7,10 @@ function clock(){
     const now= new Date()
     const diff=(end-now)/1000;
     if(diff<0) clearInterval(timer);
-    inputs[0].value=Math.floor(diff/3600/24);//DAYS
-    inputs[1].value=Math.floor(diff / 3600)%24;//HOURS
-    inputs[2].value=Math.floor(diff/60)%60;//MINUTES
-    inputs[3].value=Math.floor(diff)%60;//SECONDS
+   inputs[0].value = String(Math.floor(diff/3600/24)).padStart(2, '0');
+   inputs[1].value = String(Math.floor(diff/3600)%24).padStart(2, '0');
+   inputs[2].value = String(Math.floor(diff/60)%60).padStart(2, '0');
+   inputs[3].value = String(Math.floor(diff)%60).padStart(2, '0');
 }
 clock()
  let timer=setInterval(
