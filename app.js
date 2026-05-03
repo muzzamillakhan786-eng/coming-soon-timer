@@ -1,5 +1,5 @@
-const endDate = "2026-05-30T22:00:00";
-document.getElementById("end-Date").innerText = "30 MAY 2026 10:00 PM"; 
+const endDate = "2026-05-30T24:00:00";
+document.getElementById("end-Date").innerText = "30 MAY 2026 12:00 PM"; 
 let inputs=document.querySelectorAll("input");
 
 function clock(){
